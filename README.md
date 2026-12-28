@@ -25,6 +25,8 @@ Or all together:
 
     python run_all.py
 
+On Windows, if python is not found, type py instead, and py -m pip instead of pip.
+
 On a Mac, type `python3` and `pip3` instead of `python` and `pip`. Results are saved in a new folder called `outputs`. Compare your screen with `expected_output.txt`.
 
 ## 3. What each script does
