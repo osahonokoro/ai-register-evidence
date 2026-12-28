@@ -1,0 +1,71 @@
+=== 1_prepare_data.py ===
+ALL RECORDS: 6,318
+   US 2024: 2,133 records, 1,175 in use, 35 agencies
+   US 2025: 3,611 records, 1,480 in use, 34 agencies
+   Canada: 412 records, 160 in use, 35 agencies
+   UK: 162 records, 145 in use, 33 agencies
+   Benefit or results question left blank, systems in use: {'Canada': 27, 'US 2024': 1, 'US 2025': 41}
+   saved outputs/records.csv (6318 rows)
+
+=== 2_footprint_search.py ===
+RECORDS CONTAINING EACH KIND OF WORD
+   US 2024, environment: 40
+   US 2024, computing: 6
+   US 2024, number with a unit: 1
+   US 2025, environment: 82
+   US 2025, computing: 19
+   US 2025, number with a unit: 0
+   Canada, environment: 17
+   Canada, computing: 0
+   Canada, number with a unit: 0
+   Canada (French), french: 4
+   UK, environment: 42
+   UK, computing: 12
+   UK, number with a unit: 1
+FILED UNDER ENERGY AND ENVIRONMENT
+   US 2024: 38 of 2,133 (1.8%)
+   US 2025: 131 of 3,611 (3.6%)
+US 2025: 858 generative and 117 agentic records
+   saved outputs/footprint_passages.csv (224 rows)
+
+=== 3_benefit_search.py ===
+READING LIST
+   US 2024: 97 of 1,175 systems in use have a passage to read
+   US 2025: 153 of 1,480 systems in use have a passage to read
+   Canada: 20 of 160 systems in use have a passage to read
+   UK: 137 of 145 systems in use have a passage to read
+   Coded benefit records found by the search: 80 of 80 
+   saved outputs/benefit_passages.csv (407 rows)
+
+=== 4_analysis.py ===
+TABLE 4. Records with a benefit figure
+   US 2024: 21 of 1,175 = 1.8% (95% CI 1.2 to 2.7) {'asserted': 12, 'realised': 7, 'tested': 2}
+   US 2025: 37 of 1,480 = 2.5% (95% CI 1.8 to 3.4) {'asserted': 16, 'realised': 15, 'tested': 6}
+   Canada: 7 of 160 = 4.4% (95% CI 2.1 to 8.8) {'asserted': 4, 'realised': 3, 'tested': 0}
+   UK: 15 of 145 = 10.3% (95% CI 6.4 to 16.4) {'asserted': 6, 'realised': 6, 'tested': 3}
+   saved outputs/table4.csv (4 rows)
+TABLE 5. Do some kinds of system report more?
+   US 2024 high-impact: 8 of 269 or 13 of 906; odds ratio 2.11, p = 0.11
+   US 2024 high-impact without VA: 1 of 161 or 13 of 866; odds ratio 0.41, p = 0.71
+   US 2025 high-impact: 10 of 250 or 27 of 1,200; odds ratio 1.81, p = 0.12
+   US 2025 high-impact without VA: 3 of 149 or 23 of 1,142; odds ratio 1.00, p = 1.00
+   US 2025 generative or agentic: 15 of 444 or 22 of 1,036; odds ratio 1.61, p = 0.20
+   US 2025 mixed, in-house, purchased: 3.6%, 2.4%, 2.0% ; chi-square 2.51, df 2, p = 0.28
+   saved outputs/table5.csv (6 rows)
+OTHER RESULTS
+   US 2025 without VA and HHS: 12 of 1,066 = 1.1%
+   Canada against US 2024: p = 0.0685
+   Canada against US 2025: p = 0.19
+   UK against US 2025: p = 2.2e-05
+   UK against Canada: p = 0.0487
+   UK without the accuracy case: 9.7%, against Canada p = 0.07
+AGREEMENT BETWEEN CODERS
+   Claude and DeepSeek, figure or not: 311 of 314, kappa 0.97 (95% CI 0.94 to 1.00)
+   Claude and DeepSeek, type of benefit: 71 of 79, kappa 0.83
+   Final and co-author, figure or not: 32 of 39, kappa 0.62 (95% CI 0.33 to 0.85)
+   Final and co-author, type of benefit: 9 of 10, kappa 0.84
+   saved outputs/results.csv (46 rows)
+
+=== 5_check_paper.py ===
+46 of 46 numbers match the paper.
+
