@@ -1,5 +1,7 @@
 # Replication package: The unmetered state
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25750106.svg)](https://doi.org/10.5281/zenodo.25750106)
+
 These scripts rebuild the counts, tables, tests and agreement scores in the paper from the original public files.
 
 ## 1. Set up (once)
