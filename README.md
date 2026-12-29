@@ -67,6 +67,6 @@ The coding and these scripts were made with AI assistance (Claude, Anthropic). D
 ## 7. Credits, licence and citation
 
 - Data, codes and scripts: Osahon Okoro, University of Calabar.
-- Human coding of the check sample (`data/codes/human_sample.csv`): Iwara Obono Ofem, who coded 39 of the 40 records. R011 was left blank.
+- Human coding of the check sample (`data/codes/human_sample.csv`): Obono, Iwara Ofem (coded 39 of the 40 records; R011 was left blank).
 - Licence: MIT for the code (`LICENSE`) and CC BY 4.0 for our coding data (`LICENSE-DATA.md`). The government files keep their own terms.
 - To cite this package, see `CITATION.cff`.
