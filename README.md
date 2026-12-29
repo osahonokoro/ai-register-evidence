@@ -63,3 +63,10 @@ To test a different decision, edit `final_codes.csv` and run steps 1, 4 and 5 ag
 - United Kingdom: 162 algorithmic transparency records from GOV.UK, collected 22 December 2026. Contains public sector information licensed under the Open Government Licence v3.0.
 
 The coding and these scripts were made with AI assistance (Claude, Anthropic). DeepSeek was the second coder.
+
+## 7. Credits, licence and citation
+
+- Data, codes and scripts: Osahon Okoro, University of Calabar.
+- Human coding of the check sample (`data/codes/human_sample.csv`): Iwara Obono Ofem, who coded 39 of the 40 records. R011 was left blank.
+- Licence: MIT for the code (`LICENSE`) and CC BY 4.0 for our coding data (`LICENSE-DATA.md`). The government files keep their own terms.
+- To cite this package, see `CITATION.cff`.
